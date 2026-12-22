@@ -6,6 +6,7 @@
 <title>Rifa Sandero 2018</title>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <style>
+
 *{box-sizing:border-box}
 body{margin:0;background:#111;color:#fff;font-family:Arial,sans-serif}
 header{text-align:center;padding:24px 12px;background:#202020}
@@ -27,24 +28,18 @@ button:disabled{opacity:.5}
 .small{color:#bbb;font-size:13px}
 #pixInfo{background:#333;padding:12px;border-radius:7px;word-break:break-word}
 @media(max-width:420px){#numbers{grid-template-columns:repeat(4,1fr)}}
+header{padding:8px 12px}header h1{font-size:22px;margin:4px 0 6px}header .small{margin:3px 0;font-size:11px}header .price{font-size:18px;margin:4px 0}.poster{display:block;width:auto;max-width:100%;height:clamp(130px,32svh,250px);margin:0 auto;border-radius:8px;object-fit:contain}main{padding:6px 12px}.card{margin:6px 0;padding:10px}.card h2{font-size:19px;margin:3px 0 6px}.card .small{margin:4px 0}#search{padding:8px;margin:4px 0 7px}#numbers{gap:5px}.num{padding:8px 2px}@media(min-width:700px){#numbers{grid-template-columns:repeat(10,1fr)}}
 </style>
 </head>
 <body>
 <header>
 <h1>RIFA SANDERO 2018</h1>
-<p>Concorra a este prêmio!</p>
-<img src="Rifa%20Sandero%202018_%20Escolha%20Seu%20N%C3%BAmero.png" alt="Imagem ilustrativa do Sandero 2018" style="display:block;width:100%;max-width:650px;height:auto;margin:16px auto;border-radius:12px">
-<p class="small">Imagem ilustrativa</p>
+
+<img src="Rifa%20Sandero%202018_%20Escolha%20Seu%20N%C3%BAmero.png" alt="Imagem ilustrativa do Sandero 2018" class="poster">
+<p class="small">Imagem meramente ilustrativa</p>
 <div class="price">R$ 20,00 por número</div>
 </header>
 <main>
-<div class="card" id="regras">
-<h2>Informações e regras do sorteio</h2>
-<ul>
-<li>A data do sorteio será divulgada antecipadamente no grupo oficial da rifa.</li>
-<li>Acompanhe o grupo oficial para receber o aviso sobre a data e as informações do sorteio.</li>
-</ul>
-</div>
 <div class="card">
 <h2>Escolha seus números</h2>
 <p class="small">Números de 0000 a 9999. Vermelho = indisponível. Máximo de 10 números por compra.</p>
@@ -75,6 +70,13 @@ button:disabled{opacity:.5}
 <p class="small">Beneficiário: PAULO HENRIQUE GUIMARAES</p>
 <p class="small">Após pagar, aguarde a conferência manual. A reserva não é confirmada automaticamente.</p>
 <div id="pixInfo"></div>
+</div>
+<div class="card" id="regras">
+<h2>Informações e regras do sorteio</h2>
+<ul>
+<li>A data do sorteio será divulgada antecipadamente no grupo oficial da rifa.</li>
+<li>Acompanhe o grupo oficial para receber o aviso sobre a data e as informações do sorteio.</li>
+</ul>
 </div>
 </main>
 <script>
